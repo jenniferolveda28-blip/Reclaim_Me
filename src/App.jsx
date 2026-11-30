@@ -131,6 +131,18 @@ import WebhookConfig from './pages/WebhookConfig';
 import AnomalyRegistry from './pages/AnomalyRegistry';
 import TokenLifecycle from './pages/TokenLifecycle';
 import AuditorTaskQueue from './pages/AuditorTaskQueue';
+import CipherPassMonitor from './pages/CipherPassMonitor';
+import WebhookManager from './pages/WebhookManager';
+import ScramblingAnalytics from './pages/ScramblingAnalytics';
+import SystemIntegrityLog from './pages/SystemIntegrityLog';
+import AnomalyIncidentLog from './pages/AnomalyIncidentLog';
+import IdentityCompromiseReports from './pages/IdentityCompromiseReports';
+import WebhookEventHistory from './pages/WebhookEventHistory';
+import SystemAuditTrail from './pages/SystemAuditTrail';
+import QuantumKeyVault from './pages/QuantumKeyVault';
+import ExposureScans from './pages/ExposureScans';
+import DnaSampleRegistry from './pages/DnaSampleRegistry';
+import ScramblingOperations from './pages/ScramblingOperations';
 
 const { Pages, Layout, mainPage } = pagesConfig;
 const mainPageKey = mainPage ?? Object.keys(Pages)[0];
@@ -303,6 +315,18 @@ const AuthenticatedApp = () => {
         <Route path="/anomaly-registry" element={<LayoutWrapper currentPageName="anomaly-registry"><AnomalyRegistry /></LayoutWrapper>} />
         <Route path="/token-lifecycle" element={<LayoutWrapper currentPageName="token-lifecycle"><TokenLifecycle /></LayoutWrapper>} />
         <Route path="/auditor-task-queue" element={<LayoutWrapper currentPageName="auditor-task-queue"><AuditorTaskQueue /></LayoutWrapper>} />
+        <Route path="/cipherpass-monitor" element={<LayoutWrapper currentPageName="cipherpass-monitor"><CipherPassMonitor /></LayoutWrapper>} />
+        <Route path="/webhook-manager" element={<LayoutWrapper currentPageName="webhook-manager"><WebhookManager /></LayoutWrapper>} />
+        <Route path="/scrambling-analytics" element={<LayoutWrapper currentPageName="scrambling-analytics"><ScramblingAnalytics /></LayoutWrapper>} />
+        <Route path="/system-integrity-log" element={<LayoutWrapper currentPageName="system-integrity-log"><SystemIntegrityLog /></LayoutWrapper>} />
+        <Route path="/anomaly-incident-log" element={<LayoutWrapper currentPageName="anomaly-incident-log"><AnomalyIncidentLog /></LayoutWrapper>} />
+        <Route path="/identity-compromise-reports" element={<LayoutWrapper currentPageName="identity-compromise-reports"><IdentityCompromiseReports /></LayoutWrapper>} />
+        <Route path="/webhook-event-history" element={<LayoutWrapper currentPageName="webhook-event-history"><WebhookEventHistory /></LayoutWrapper>} />
+        <Route path="/system-audit-trail" element={<LayoutWrapper currentPageName="system-audit-trail"><SystemAuditTrail /></LayoutWrapper>} />
+        <Route path="/quantum-key-vault" element={<LayoutWrapper currentPageName="quantum-key-vault"><QuantumKeyVault /></LayoutWrapper>} />
+        <Route path="/exposure-scans" element={<LayoutWrapper currentPageName="exposure-scans"><ExposureScans /></LayoutWrapper>} />
+        <Route path="/dna-sample-registry" element={<LayoutWrapper currentPageName="dna-sample-registry"><DnaSampleRegistry /></LayoutWrapper>} />
+        <Route path="/scrambling-operations" element={<LayoutWrapper currentPageName="scrambling-operations"><ScramblingOperations /></LayoutWrapper>} />
       </Route>
 
       <Route path="*" element={<PageNotFound />} />

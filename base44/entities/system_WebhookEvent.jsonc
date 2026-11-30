@@ -1,0 +1,74 @@
+{
+  "name": "system_WebhookEvent",
+  "type": "object",
+  "properties": {
+    "webhook_name": {
+      "type": "string",
+      "description": "Name of the webhook endpoint that was delivered to"
+    },
+    "target_url": {
+      "type": "string",
+      "description": "Destination URL of the delivery attempt"
+    },
+    "event_type": {
+      "type": "string",
+      "description": "Security event that triggered the delivery"
+    },
+    "response_status": {
+      "type": "number",
+      "description": "HTTP status code returned by the destination"
+    },
+    "success": {
+      "type": "boolean",
+      "default": true,
+      "description": "Whether the destination accepted the delivery"
+    },
+    "latency_ms": {
+      "type": "number",
+      "default": 0,
+      "description": "Round-trip delivery time in milliseconds"
+    },
+    "error_message": {
+      "type": "string",
+      "maxLength": 1000,
+      "description": "Failure detail when the delivery did not succeed"
+    },
+    "delivered_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the delivery attempt was made"
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 1000,
+      "description": "Optional notes"
+    }
+  },
+  "required": [
+    "webhook_name",
+    "event_type",
+    "delivered_at"
+  ],
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
