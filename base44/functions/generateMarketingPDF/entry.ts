@@ -57,7 +57,11 @@ Deno.serve(async (req) => {
             doc.text('EXECUTIVE SUMMARY', 20, y);
             y += 12;
             doc.setFontSize(10);
-            doc.text('Reclaim Me is built on three interlocking layers:', 20, y);
+            doc.text('Reclaim Me is a personal authentication system designed to help you access', 20, y);
+            y += 6;
+            doc.text('and recover your online life, with DNA-based identity intended to serve as your key.', 20, y);
+            y += 10;
+            doc.text('Built on three interlocking layers:', 20, y);
             y += 6;
             doc.text('HelixVerify DNA authentication, CipherPass gateway, and Dynamic Scrambler.', 20, y);
             y += 10;
@@ -65,13 +69,13 @@ Deno.serve(async (req) => {
             y += 8;
             doc.text('✓ 99.8% accuracy target (pending validation) — HelixVerify DNA authentication', 25, y);
             y += 6;
-            doc.text('✓ Real-time threat detection with AI', 25, y);
+            doc.text('✓ Real-time monitoring of access to your own accounts', 25, y);
             y += 6;
             doc.text('✓ API keys rotate every 2-5 seconds via Dynamic Scrambler', 25, y);
             y += 6;
             doc.text('✓ Zero successful breaches in simulation', 25, y);
             y += 6;
-            doc.text('✓ Enterprise-grade monitoring and analytics', 25, y);
+            doc.text('✓ Continuous monitoring and clear analytics for your accounts', 25, y);
 
             doc.addPage();
             y = 20;
@@ -87,7 +91,7 @@ Deno.serve(async (req) => {
             doc.setFontSize(9);
             doc.text('DNA-based wearable identity anchor with hardware-backed rotation and liveness.', 25, y);
             y += 5;
-            doc.text('Each device is paired to unique genetic markers, impossible to replicate.', 25, y);
+            doc.text('Each device is bound to your genetic markers, intended to make replication impractical.', 25, y);
             y += 5;
             doc.text('Supports account recovery and multi-account linking.', 25, y);
             y += 15;
@@ -107,7 +111,7 @@ Deno.serve(async (req) => {
             doc.setFontSize(9);
             doc.text('Continuous moving-target defense rotating keys, paths, and encryption layers.', 25, y);
             y += 5;
-            doc.text('Makes stolen credentials worthless within seconds.', 25, y);
+            doc.text('Intended to make stolen credentials expire before they can be used.', 25, y);
 
             doc.addPage();
             y = 20;
@@ -232,7 +236,10 @@ Deno.serve(async (req) => {
             y += 15;
 
             doc.setFontSize(12);
-            doc.text('Next-Generation Multi-Layer Authentication', 20, y);
+            doc.text('Personal Authentication for Your Online Life', 20, y);
+            y += 8;
+            doc.setFontSize(9);
+            doc.text('DNA-based identity, intended to serve as the key to the accounts you already own.', 20, y);
             y += 20;
 
             doc.setFontSize(14);
@@ -241,9 +248,9 @@ Deno.serve(async (req) => {
             doc.setFontSize(10);
             doc.text('- DNA-based wearable identity anchor with hardware-backed rotation and liveness', 25, y);
             y += 7;
-            doc.text('- 99.8% accuracy rate', 25, y);
+            doc.text('- 99.8% accuracy target (pending validation)', 25, y);
             y += 7;
-            doc.text('- Designed to resist spoofing (hardware required) — credentials', 25, y);
+            doc.text('- Intended to resist spoofing: physical hardware required for every sign-in', 25, y);
             y += 15;
 
             doc.setFontSize(14);
@@ -263,22 +270,24 @@ Deno.serve(async (req) => {
             doc.setFontSize(10);
             doc.text('- API keys rotate every 2-5 seconds', 25, y);
             y += 7;
-            doc.text('- Stolen credentials expire instantly', 25, y);
+            doc.text('- Intended to make stolen credentials expire before use', 25, y);
             y += 7;
             doc.text('- Continuous moving-target defense across keys, paths, and encryption layers', 25, y);
             y += 20;
 
             doc.setFontSize(16);
-            doc.text('Why Choose Us?', 20, y);
+            doc.text('Why It Matters', 20, y);
             y += 10;
             doc.setFontSize(10);
             doc.text('✓ Security target: 99.9%+ (architected for resilience)', 25, y);
             y += 7;
-            doc.text('✓ Real-time threat detection and neutralization', 25, y);
+            doc.text('✓ Real-time monitoring of access to your accounts', 25, y);
             y += 7;
-            doc.text('✓ AI-powered behavior analysis', 25, y);
+            doc.text('✓ AI-powered behavior analysis on your own activity', 25, y);
             y += 7;
             doc.text('✓ Zero successful breaches in testing', 25, y);
+            y += 7;
+            doc.text('✓ One key for the digital life you already have', 25, y);
 
         } else if (type === 'technical') {
             // Technical Whitepaper
@@ -287,17 +296,26 @@ Deno.serve(async (req) => {
             y += 10;
             doc.setFontSize(12);
             doc.text('Reclaim Me Three-Pillar Architecture', 20, y);
-            y += 20;
+            y += 10;
+            doc.setFontSize(9);
+            doc.text('Reclaim Me is a personal authentication system designed to help you access and', 20, y);
+            y += 5;
+            doc.text('recover your online life, with DNA-based identity intended to serve as your key.', 20, y);
+            y += 15;
 
             doc.setFontSize(14);
             doc.text('HelixVerify DNA Authentication', 20, y);
             y += 10;
             doc.setFontSize(9);
-            doc.text('Our proprietary HelixVerify wearable token extracts unique DNA markers from', 25, y);
+            doc.text('The HelixVerify wearable token extracts unique DNA markers from a biological', 25, y);
             y += 5;
-            doc.text('biological samples, creating an unhackable biometric signature with 99.8%', 25, y);
+            doc.text('sample and converts them into a one-way cryptographic hash, targeting 99.8%', 25, y);
             y += 5;
-            doc.text('accuracy. Unlike passwords or fingerprints, DNA cannot be stolen or replicated.', 25, y);
+            doc.text('accuracy (pending validation). Unlike a password or a fingerprint, a genetic', 25, y);
+            y += 5;
+            doc.text('signature is not something a person can hand over or reset, and it is intended', 25, y);
+            y += 5;
+            doc.text('to make copying or guessing impractical. That is design intent, not a guarantee.', 25, y);
             y += 15;
 
             doc.setFontSize(14);
@@ -327,36 +345,42 @@ Deno.serve(async (req) => {
             doc.text('INVESTOR PITCH', 20, y);
             y += 15;
             doc.setFontSize(14);
-            doc.text('The Future of Cybersecurity', 20, y);
+            doc.text('The Future of Personal Authentication', 20, y);
             y += 20;
 
             doc.setFontSize(16);
             doc.text('The Problem:', 20, y);
             y += 10;
             doc.setFontSize(10);
-            doc.text('• $10.5 trillion in cybercrime damages by 2025', 25, y);
+            doc.text('• People lose access to their own digital lives every day', 25, y);
             y += 7;
-            doc.text('• Traditional security fails against modern threats', 25, y);
+            doc.text('• Accounts are locked, hijacked, or tied to credentials that leak', 25, y);
             y += 7;
-            doc.text('• 95% of breaches involve stolen credentials', 25, y);
+            doc.text('• 81% of breaches involve stolen credentials', 25, y);
+            y += 7;
+            doc.text('• Recovery is slow, manual, and hard to prove', 25, y);
             y += 20;
 
             doc.setFontSize(16);
             doc.text('Our Solution:', 20, y);
             y += 10;
             doc.setFontSize(10);
-            doc.text('Three revolutionary technologies working as one architected-for-resilience system', 25, y);
+            doc.text('One personal authentication system for the accounts a person already owns,', 25, y);
+            y += 7;
+            doc.text('built on DNA-based identity intended to serve as their key.', 25, y);
+            y += 7;
+            doc.text('HelixVerify for identity, CipherPass for access, Dynamic Scrambler for resilience.', 25, y);
             y += 20;
 
             doc.setFontSize(16);
             doc.text('Market Opportunity:', 20, y);
             y += 10;
             doc.setFontSize(10);
-            doc.text('• $200B+ cybersecurity market', 25, y);
+            doc.text('• Digital identity and access management: $55B+', 25, y);
             y += 7;
-            doc.text('• Every Fortune 500 company is a potential customer', 25, y);
+            doc.text('• Biometric authentication growing at roughly 20% a year', 25, y);
             y += 7;
-            doc.text('• Government and military applications', 25, y);
+            doc.text('• Every person with an online life is a potential user', 25, y);
             y += 20;
 
             doc.setFontSize(16);

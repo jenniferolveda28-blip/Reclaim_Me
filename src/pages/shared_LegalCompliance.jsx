@@ -177,8 +177,8 @@ export default function SharedLegalCompliance() {
               <CardHeader>
                 <CardTitle className="flex items-center gap-2"><Shield className="w-5 h-5 text-cyan-400" /> Overview</CardTitle>
                 <CardDescription>
-                  Our platform uses DNA-based biometric authentication — the only identity factor that
-                  cannot be forged, stolen, or socially engineered. Because genetic data is among the
+                  Our platform uses DNA-based biometric authentication, an identity factor intended to be
+                  impractical to forge, steal, or socially engineer. Because genetic data is among the
                   most sensitive information a person can share, we hold ourselves to the strictest
                   privacy standards in the industry.
                 </CardDescription>

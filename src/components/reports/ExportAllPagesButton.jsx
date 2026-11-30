@@ -385,7 +385,7 @@ export default function ExportAllPagesButton() {
 
       // 27. SeekingPartners
       section('25. SEEKING PARTNERS');
-      body('Reclaim Me is seeking strategic partners in cybersecurity, API infrastructure, and biometric authentication. Partnership opportunities include technology integration, co-development, distribution agreements, and investment. The system is based in Texas, USA and operates under Texas state jurisdiction with NDA-protected disclosures.');
+      body('Reclaim Me is a personal authentication system designed to help people access and recover their own online lives, with DNA-based identity intended to serve as their key. We are seeking strategic partners in biometric hardware, biological sample processing, and identity access engineering. Partnership opportunities include technology integration, co-development, distribution agreements, and investment. The project is based in Texas, USA and operates under Texas state jurisdiction with NDA-protected disclosures.');
 
       // 28. InvestorCRM
       section('26. INVESTOR CRM');

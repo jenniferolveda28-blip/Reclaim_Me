@@ -57,12 +57,12 @@ export default function Authenticator() {
             </div>
             <PrintReportButton
               reportTitle="HelixVerify — Wearable DNA Authentication Report"
-              subtitle="How the HelixVerify wearable DNA authenticator works — and why it cannot be faked."
+              subtitle="How the HelixVerify wearable DNA authenticator works, and what it is designed to make impractical."
               filename="helixverify-authenticator-report-{date}.pdf"
               sections={[
                 {
                   heading: 'WHAT IS HELIXVERIFY?',
-                  body: 'HelixVerify (HLXV) is our DNA-based wearable identity anchor with hardware-backed rotation and liveness. Instead of passwords, PINs, or security questions — all of which can be stolen — HelixVerify uses your unique genetic signature to verify your identity.\n\nYou cannot steal someone\'s DNA. You cannot guess it. You cannot fake it. This makes HelixVerify the foundational identity layer of Reclaim Me.'
+                  body: 'HelixVerify (HLXV) is our DNA-based wearable identity anchor with hardware-backed rotation and liveness. Instead of passwords, PINs, or security questions, all of which can be stolen, HelixVerify uses your genetic signature to verify that you are you.\n\nA genetic signature is not a secret you can hand over, reset, or read off a screen, which is intended to make it impractical to copy or guess. HelixVerify is the foundational identity layer of Reclaim Me: your DNA-based key to your own online life.'
                 },
                 {
                   heading: 'LIVE SYSTEM STATUS',
@@ -79,15 +79,15 @@ export default function Authenticator() {
                 },
                 {
                   heading: 'HOW HELIXVERIFY DNA AUTHENTICATION WORKS',
-                  body: 'Step 1 — SAMPLE ENROLLMENT\nThe user enrolls via a biological sample bound to the HelixVerify wearable hardware token.\n\nStep 2 — GENETIC MARKER EXTRACTION\nSingle Nucleotide Polymorphisms (SNPs) — unique DNA variations that differ between every human being — serve as the cryptographic seed for the user\'s authentication token.\n\nStep 3 — CRYPTOGRAPHIC HASH GENERATION\nThe markers are combined and processed through HMAC-SHA256, producing a unique 256-bit hash bound to the physical HelixVerify hardware token using a Trusted Platform Module (TPM).\n\nStep 4 — TOTP CODE GENERATION\nThe DNA hash + current timestamp generate a 6-digit Time-based One-Time Password (TOTP) that changes every 2 seconds. Even if an attacker captures the code, it expires before they can use it.\n\nStep 5 — LIVENESS DETECTION\nThe wearable token verifies continuous physiological liveness so the credential cannot be used from a removed or stolen device.\n\nResult: Authentication that cannot be replicated, stolen, or guessed.'
+                  body: 'Step 1 — SAMPLE ENROLLMENT\nThe user enrolls via a biological sample bound to the HelixVerify wearable hardware token.\n\nStep 2 — GENETIC MARKER EXTRACTION\nSingle Nucleotide Polymorphisms (SNPs) — unique DNA variations that differ between every human being — serve as the cryptographic seed for the user\'s authentication token.\n\nStep 3 — CRYPTOGRAPHIC HASH GENERATION\nThe markers are combined and processed through HMAC-SHA256, producing a unique 256-bit hash bound to the physical HelixVerify hardware token using a Trusted Platform Module (TPM).\n\nStep 4 — TOTP CODE GENERATION\nThe DNA hash + current timestamp generate a 6-digit Time-based One-Time Password (TOTP) that changes every 2 seconds. Even if an attacker captures the code, it expires before they can use it.\n\nStep 5 — LIVENESS DETECTION\nThe wearable token verifies continuous physiological liveness so the credential is not intended to work from a removed or stolen device.\n\nResult: authentication designed to make replication, theft, and guessing impractical.'
                 },
                 {
                   heading: 'CONTINUOUS AUTHENTICATION',
                   body: 'Unlike traditional systems that authenticate once at login, HelixVerify performs continuous authentication throughout the session:\n\n• Every 30 seconds — Silent hardware-backed re-verification in background\n• Every 5 minutes — Liveness check to detect session handoff\n• On behavioral anomaly — Immediate re-authentication triggered\n• On location change — Full re-verification required\n\nIf a user walks away from their device and someone else sits down, the system detects the change within 30 seconds and locks the session automatically.'
                 },
                 {
-                  heading: 'WHY THE BREATHALYZER CANNOT BE FAKED',
-                  body: '✗ Recorded breath — DETECTED. The system measures live CO2/O2 exchange ratios.\n✗ Synthetic DNA — DETECTED. The nano-biosensor detects natural cellular markers absent in synthetic samples.\n✗ Someone else\'s breath — REJECTED. Each person\'s genetic signature is unique to 1 in 10^15 probability.\n✗ Deepfake/AI-generated sample — REJECTED. Physical chemical analysis cannot be digitally spoofed.\n✗ Stolen hardware token — USELESS. Token only works with the registered DNA signature.\n\nThe attacker would need: the victim\'s actual DNA + their physical hardware token + bypass liveness detection — all simultaneously. This is physically impossible in a real-world attack scenario.'
+                  heading: 'WHY THE BREATHALYZER IS HARD TO FAKE',
+                  body: '✗ Recorded breath — DETECTED. The system measures live CO2/O2 exchange ratios.\n✗ Synthetic DNA — DETECTED. The nano-biosensor detects natural cellular markers absent in synthetic samples.\n✗ Someone else\'s breath — REJECTED. Each person\'s genetic signature is distinct, with a reported match probability of 1 in 10^15.\n✗ Deepfake/AI-generated sample — REJECTED. Physical chemical analysis is not something a digital artifact can imitate.\n✗ Stolen hardware token — USELESS. Token only works with the registered DNA signature.\n\nAn attacker would need the victim\'s actual DNA, their physical hardware token, and a way past liveness detection, all at the same time. The design is intended to make that impractical, and it is still pending independent validation.'
                 },
                 {
                   heading: 'ACCOUNT RECOVERY PROTOCOL',

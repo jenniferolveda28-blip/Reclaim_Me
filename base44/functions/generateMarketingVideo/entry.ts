@@ -25,9 +25,9 @@ Deno.serve(async (req) => {
         let prompt = '';
         
         if (type === 'demo') {
-            prompt = `Professional product demonstration video: Reclaim Me featuring HelixVerify wearable DNA authentication, CipherPass gateway, and Dynamic Scrambler, futuristic UI with blue and purple color scheme, modern tech aesthetic, smooth camera movements`;
+            prompt = `Professional product demonstration video: Reclaim Me, a personal authentication platform for an individual's own online accounts, featuring the HelixVerify wearable DNA authentication token, CipherPass access gateway, and Dynamic Scrambler, calm and human tone rather than corporate security imagery, one person unlocking their own accounts, futuristic UI with blue and purple color scheme, modern tech aesthetic, smooth camera movements`;
         } else if (type === 'explainer') {
-            prompt = `Educational explainer video: Reclaim Me next-generation authentication concepts illustrated with clean animations, showing HelixVerify DNA authentication, CipherPass protected API gateway, and Dynamic Scrambler, infographic style with icons and diagrams, professional business presentation`;
+            prompt = `Educational explainer video: Reclaim Me personal authentication concepts illustrated with clean animations, showing how one person's DNA-based identity is intended to serve as the key to their own online accounts, with the HelixVerify token, CipherPass access layer, and Dynamic Scrambler, infographic style with icons and diagrams, warm and approachable presentation`;
         }
 
         // Generate video with Runway Gen-3 Alpha

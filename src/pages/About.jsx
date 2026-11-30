@@ -17,15 +17,15 @@ export default function About() {
             interlocking layers: <strong>HelixVerify</strong> (DNA-based wearable identity anchor with hardware-backed
             rotation and liveness), <strong>CipherPass</strong> (protected key and API gateway layer), and
             <strong> Dynamic Scrambler</strong> (continuous moving-target defense across keys, paths, and encryption
-            layers). Together, these capabilities create an authentication architecture that combines uncopyable
-            identity verification with infrastructure that changes faster than attackers can exploit it.
+            layers). Together, these capabilities create an authentication architecture that pairs identity
+            verification intended to be impractical to copy with infrastructure that keeps changing underfoot.
           </p>
           <p>
             Beyond core authentication, the platform includes automated data-broker exposure search, one-click
             removal requests, and identity protection as an added benefit for enrolled users. It is designed for
-            enterprises, government agencies, and security-conscious organizations, as well as biomedical
-            researchers, hardware engineers, and university labs who can help bring the physical HelixVerify
-            wearable token prototype to life.
+            individuals who want a reliable way back into their own online life, and it is being built alongside
+            biomedical researchers, hardware engineers, and university labs who can help bring the physical
+            HelixVerify wearable token prototype to life.
           </p>
           <p>
             The system was built independently by a solo developer based in Texas, USA, without funding,
@@ -35,11 +35,12 @@ export default function About() {
             in software, and the physical HelixVerify sensor hardware prototype is the next frontier.
           </p>
           <p>
-            Our mission is simple: make digital identity verification uncopyable, make API access
-            self-defending, and make credential theft mathematically impractical. Instead of relying on static
-            credentials, the system continuously reinvents itself — rotating keys, routes, and encryption layers
-            hundreds of times per minute — so that by the time an attacker maps your infrastructure, every path
-            they discovered has already changed.
+            Reclaim Me is a personal authentication system designed to help you access and recover your online
+            life, with DNA-based identity intended to serve as your key. The goal is a personal identity key that
+            is impractical to copy, an access layer that keeps itself current, and a recovery path that does not
+            depend on remembering something. Instead of relying on static credentials, the system continuously
+            reinvents itself, rotating keys, routes, and encryption layers many times per minute, so anything an
+            attacker learns about your access has a short life.
           </p>
         </div>
 
@@ -49,7 +50,7 @@ export default function About() {
             <h2 className="text-lg font-bold text-white mb-2">1. HelixVerify</h2>
             <p className="text-sm text-slate-400">
               DNA-based wearable identity anchor with hardware-backed rotation and liveness. Produces a cryptographic
-              hash that cannot be stolen or forged.
+              hash intended to make copying or forging the credential impractical.
             </p>
           </div>
           <div className="bg-purple-950/30 border border-purple-500/40 rounded-xl p-6">

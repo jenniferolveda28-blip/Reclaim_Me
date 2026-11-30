@@ -25,7 +25,7 @@ const SECTIONS = [
     intro: 'Physical components to be specified, sourced and tested.',
     items: [
       { id: 'HW-01', priority: M, text: 'Secure element or equivalent tamper-resistant chip that stores the token secret and is non-exportable.' },
-      { id: 'HW-02', priority: M, text: 'Unique, factory-provisioned hardware identifier that cannot be cloned or rewritten.' },
+      { id: 'HW-02', priority: M, text: 'Unique, factory-provisioned hardware identifier that is not intended to be cloned or rewritten.' },
       { id: 'HW-03', priority: M, text: 'Accurate real-time clock (or secure time sync) sufficient to keep code windows aligned with the server.' },
       { id: 'HW-04', priority: M, text: 'Wearable form factor (e.g., wristband) with a display or secure companion link to present the current code.' },
       { id: 'HW-05', priority: S, text: 'On-body detection sensor for liveness (HW-ties to FR-06).' },

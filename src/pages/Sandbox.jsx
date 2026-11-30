@@ -46,7 +46,7 @@ export default function Sandbox() {
             <Textarea
               value={prompt}
               onChange={(e) => setPrompt(e.target.value)}
-              placeholder="e.g., What's the weather in Austin, TX? or Search for recent news about cybersecurity..."
+              placeholder="e.g., What's the weather in Austin, TX? or Search for recent news about data broker listings..."
               className="bg-slate-950/50 border-slate-700 text-white min-h-[100px]"
             />
             <div className="flex items-center gap-2">

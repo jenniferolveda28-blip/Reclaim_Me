@@ -273,7 +273,7 @@ export default function SelfCertificationForm() {
               <div className="bg-slate-800/40 rounded-lg p-3 border border-slate-700">
                 <div className="flex items-center gap-2 text-xs text-slate-500">
                   <Cpu className="w-4 h-4" />
-                  <span>The serial is cryptographically unique and cannot be cloned or duplicated.</span>
+                  <span>The serial is cryptographically unique, so a duplicate is not intended to pass verification.</span>
                 </div>
               </div>
             </>

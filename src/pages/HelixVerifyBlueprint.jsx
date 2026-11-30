@@ -20,7 +20,7 @@ const LAYERS = [
         name: 'Unique Identifier Module (UIM)',
         icon: FileBadge,
         spec: 'Non-clonable silicon ID embedded at manufacture. Cryptographically distinct across all tokens.',
-        purpose: 'Ensures every device is globally unique and cannot be replicated or spoofed.'
+        purpose: 'Ensures every device is globally unique, so a replicated or spoofed unit is not intended to pass.'
       },
       {
         name: 'Temporal Cryptography Engine (TCE)',

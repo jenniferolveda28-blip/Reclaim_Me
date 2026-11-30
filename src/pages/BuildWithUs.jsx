@@ -48,6 +48,10 @@ export default function BuildWithUs() {
           is running today. The device that anchors identity to a person rather than a password is not, and we are
           looking for the engineers and partners who want to build it.
         </p>
+        <p className="text-cyan-200/80 text-sm md:text-base max-w-3xl leading-relaxed mt-4">
+          Reclaim Me is a personal authentication system designed to help you access and recover your online life,
+          with DNA-based identity intended to serve as your key.
+        </p>
         <div className="flex flex-wrap gap-3 mt-6">
           <a href="#apply" className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white text-sm font-medium transition-colors">
             Start a conversation <ArrowRight className="w-4 h-4" />

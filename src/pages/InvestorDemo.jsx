@@ -1121,7 +1121,7 @@ export default function InvestorDemo() {
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-left">
                 <div className="bg-slate-900/50 p-4 rounded-lg">
                   <h3 className="font-bold text-lg mb-2 text-green-400">1. HelixVerify</h3>
-                  <p className="text-sm text-slate-300">DNA-based wearable identity anchor with hardware-backed rotation and liveness. Cannot be stolen, faked, or phished.</p>
+                  <p className="text-sm text-slate-300">DNA-based wearable identity anchor with hardware-backed rotation and liveness. Intended to be impractical to steal, fake, or phish.</p>
                 </div>
                 <div className="bg-slate-900/50 p-4 rounded-lg">
                   <h3 className="font-bold text-lg mb-2 text-blue-400">2. CipherPass</h3>

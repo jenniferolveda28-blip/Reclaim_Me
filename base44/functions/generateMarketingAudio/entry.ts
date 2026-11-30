@@ -25,28 +25,30 @@ Deno.serve(async (req) => {
         let script = '';
         
         if (type === 'intro') {
-            script = `Welcome to the future of cybersecurity. Today we're diving into a revolutionary system that makes hacking designed to be computationally infeasible.
+            script = `Reclaim Me is a personal authentication system designed to help you access and recover your online life, with DNA-based identity intended to serve as your key.
 
-Picture this: A security architecture so advanced, it uses your DNA for authentication. Not your fingerprint. Not your face. Your actual DNA. Combined with technology that scrambles API keys every 30 milliseconds, making stolen credentials worthless before hackers can use them.
+Picture this. Instead of a password you have to remember, or a code someone can read off your screen, your own biology becomes the key. Not a fingerprint. Not a face scan. DNA markers from a sample you provide once, bound to a wearable token you carry.
 
-This is Reclaim Me. And it's about to change everything about how we protect our digital lives.
+That token generates a new six-digit code every two seconds, and behind it the system rotates keys, routes, and encryption layers continuously, so a credential captured in transit has a very short life.
 
-Over the next few minutes, we'll explore how this breakthrough technology is protecting Fortune 500 companies, government agencies, and could soon protect you too.`;
+This is Reclaim Me. It is built for one person at a time. You, and the accounts you already own.
+
+Over the next few minutes, we'll walk through how the three layers work together, what exists today, and what is still ahead.`;
 
         } else if (type === 'deepdive') {
-            script = `Welcome to this deep dive on Reclaim Me. We're facing an authentication crisis. Traditional passwords, even two-factor authentication, are being breached daily.
+            script = `Welcome to this deep dive on Reclaim Me. We're facing an access problem, not a corporate security problem. Passwords leak, recovery flows fail, and the accounts people depend on can lock them out of their own life.
 
-Our first layer: HelixVerify — our DNA-based wearable identity anchor with hardware-backed rotation and liveness. We capture your unique genetic signature and convert it to an irreversible hash, making it impossible to steal or replicate.
+Our first layer: HelixVerify, a DNA-based wearable identity anchor with hardware-backed rotation and liveness. A biological sample is converted into a one-way cryptographic hash, so the raw genetic material is never stored. The intent is to make a genetic signature impractical to copy, guess, or hand over. That is design intent, and it is still pending validation.
 
-Second layer: CipherPass — our protected key and API gateway layer. One hardware token replaces hundreds of passwords, connecting to all your accounts through intelligent routing that adapts in real-time.
+Second layer: CipherPass, the access layer. One token replaces hundreds of passwords and connects to the accounts you already use, with routing that adapts in real time.
 
-Third layer: Dynamic Scrambler — continuous moving-target defense. Every 30 milliseconds, the system reorganizes its internal structure. API keys, data paths, and encryption layers shift continuously. It's like trying to break into a building that's constantly rearranging its rooms.
+Third layer: Dynamic Scrambler, a moving-target defense. Every few seconds the system reorganizes its internal structure. Keys, data paths, and encryption layers shift continuously, so a stolen credential has a short window before it stops working.
 
-The AI threat detection layer monitors millions of data points, identifying attack patterns before they succeed. We've seen simulated attacks neutralized in under 50 milliseconds.
+Around all of it, monitoring watches your own activity, flags anything that looks unlike you, and walks you through recovery when something goes wrong.
 
-For businesses, adoption is seamless. The system integrates with existing infrastructure. For individuals, it's a single device that protects everything.
+For an individual, this is one device that opens and restores the digital life you already have. For partners building with us, the software layer is ready for scientific validation today.
 
-This isn't just better security. It's a fundamental shift in how we think about digital protection. The future is here.`;
+This isn't better corporate security. It's a different way to prove that you are you.`;
         }
 
         // Generate audio with ElevenLabs

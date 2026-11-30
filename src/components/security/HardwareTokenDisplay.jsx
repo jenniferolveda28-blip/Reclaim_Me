@@ -125,7 +125,7 @@ export default function HardwareTokenDisplay({ token }) {
         <div className="space-y-2 pt-2 border-t border-indigo-500/30">
           <div className="flex items-center gap-2 text-xs">
             <Shield className="w-4 h-4 text-green-400" />
-            <span>Hardware-bound • Cannot be cloned</span>
+            <span>Hardware-bound • Intended to resist cloning</span>
           </div>
           <div className="flex items-center gap-2 text-xs">
             <Lock className="w-4 h-4 text-green-400" />
@@ -137,7 +137,7 @@ export default function HardwareTokenDisplay({ token }) {
           </div>
           <div className="flex items-center gap-2 text-xs">
             <Zap className="w-4 h-4 text-green-400" />
-            <span>Impossible to hack via email/phone</span>
+            <span>Not phishable by email or phone</span>
           </div>
         </div>
 

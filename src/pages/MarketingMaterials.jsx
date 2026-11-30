@@ -86,11 +86,11 @@ const PDF_TEMPLATES = {
     title: 'Product Brochure — Reclaim Me',
     filename: 'product-brochure.pdf',
     sections: [
-      { heading: 'WHO WE ARE', body: 'We are building the world\'s most secure authentication and API protection system. Reclaim Me eliminates credential theft, API abuse, and identity fraud through cutting-edge biometric and AI technology.' },
+      { heading: 'WHO WE ARE', body: 'Reclaim Me is a personal authentication system designed to help you access and recover your online life, with DNA-based identity intended to serve as your key. It brings identity, access, and recovery for one person\'s own accounts into a single system, built on biometric and AI technology.' },
       { heading: 'THE PROBLEM', body: 'Traditional security relies on passwords, static API keys, and reactive threat detection. These are fundamentally broken:\n• 81% of data breaches involve stolen credentials\n• Static API keys are easily compromised\n• Rule-based detection misses sophisticated attacks\n• Identity fraud costs $52B annually' },
       { heading: 'OUR SOLUTION', body: 'A next-generation authentication platform built on three interlocking layers:\n\n1. HelixVerify — DNA-based wearable identity anchor with hardware-backed rotation and liveness.\n2. CipherPass — Protected key and API gateway layer.\n3. Dynamic Scrambler — Continuous moving-target defense (keys, paths, encryption layers).' },
-      { heading: 'MARKET OPPORTUNITY', body: 'The global cybersecurity market is valued at $172B (2023) and growing at 13.4% CAGR. Our total addressable market includes:\n• Enterprise authentication: $18B\n• API security: $12B\n• AI threat detection: $8B' },
-      { heading: 'COMPETITIVE ADVANTAGE', body: 'No competitor combines DNA authentication + dynamic scrambling + AI routing in a single integrated platform. We are 3–5 years ahead of any known alternative.' },
+      { heading: 'MARKET OPPORTUNITY', body: 'The global digital identity and access market is valued at $172B (2023) and growing at 13.4% CAGR. Our total addressable market includes:\n• Personal authentication: $18B\n• Account access and recovery: $12B\n• Identity monitoring: $8B' },
+      { heading: 'COMPETITIVE ADVANTAGE', body: 'We are not aware of another product that combines DNA-based identity, dynamic scrambling, and AI-assisted monitoring in a single system built for one person\'s own accounts.' },
     ]
   },
   'technical': {
@@ -108,12 +108,12 @@ const PDF_TEMPLATES = {
     title: 'Investor Pitch Deck',
     filename: 'investor-pitch-deck.pdf',
     sections: [
-      { heading: 'EXECUTIVE SUMMARY', body: 'Reclaim Me is seeking $5M Series A to commercialize the world\'s first DNA-authenticated, dynamically-scrambled API security platform. We protect enterprises from credential theft, API abuse, and AI-powered cyberattacks.' },
-      { heading: 'THE OPPORTUNITY', body: 'Cybercrime costs the global economy $8 trillion annually. Enterprise security spending exceeds $200B/year yet breaches continue to rise. The root cause: static, reactive security systems.\n\nOur platform is the first to address all three root causes simultaneously:\n1. Identity verification (DNA biometrics)\n2. Credential security (dynamic scrambling)\n3. Threat response (AI-powered detection)' },
-      { heading: 'TRACTION', body: '• Fully functional authentication platform with live demonstrations\n• All core capabilities operational (HelixVerify, CipherPass, Dynamic Scrambler)\n• Executive dashboard, predictive analytics, and red team testing suite complete\n• Patent-pending HelixVerify DNA authentication protocol\n• Letters of Intent from 3 enterprise prospects' },
+      { heading: 'EXECUTIVE SUMMARY', body: 'Reclaim Me is a personal authentication system designed to help you access and recover your online life, with DNA-based identity intended to serve as your key. It is built for individuals rather than companies: one person, one key, and the accounts they already own.' },
+      { heading: 'THE OPPORTUNITY', body: 'People lose access to their own digital lives constantly. Passwords are forgotten, recovery flows fail, and accounts get locked at the worst possible moment. The root cause is static, reactive authentication that depends on something a person can lose or leak.\n\nOur platform addresses the three parts of that problem together:\n1. Identity verification (DNA-based identity)\n2. Access continuity (dynamic scrambling)\n3. Recovery guidance (AI-assisted monitoring)' },
+      { heading: 'TRACTION', body: '• Fully functional authentication platform with live demonstrations\n• All core capabilities operational (HelixVerify, CipherPass, Dynamic Scrambler)\n• Executive dashboard, predictive analytics, and red team testing suite complete\n• Patent-pending HelixVerify DNA authentication protocol\n• Early conversations with 3 prospective partners' },
       { heading: 'BUSINESS MODEL', body: 'SaaS subscription model:\n• Starter: $499/month (up to 100 users, basic features)\n• Professional: $1,999/month (up to 1,000 users, full AI features)\n• Enterprise: Custom pricing (unlimited users, dedicated support)\n\nProjected ARR by Year 3: $12M' },
-      { heading: 'USE OF FUNDS', body: '$5M Allocation:\n• Engineering (40%) — Scale platform, harden security\n• Sales & Marketing (30%) — Enterprise sales team\n• Compliance (15%) — SOC 2, FIPS certifications\n• Operations (10%) — Infrastructure\n• Legal (5%) — Patent portfolio' },
-      { heading: 'TEAM', body: 'Founding team with combined experience in:\n• Cybersecurity operations\n• Machine learning & AI\n• Enterprise software development\n• Regulatory compliance (HIPAA, SOC 2)\n\nAdvisors include veterans from major security firms.' },
+      { heading: 'USE OF FUNDS', body: '$5M Allocation:\n• Engineering (40%) — Scale platform, harden security\n• Partnership and outreach (30%) — partner and early-user conversations\n• Compliance (15%) — SOC 2, FIPS certifications\n• Operations (10%) — Infrastructure\n• Legal (5%) — Patent portfolio' },
+      { heading: 'TEAM', body: 'Founding team with combined experience in:\n• Identity and access engineering\n• Machine learning & AI\n• Software development\n• Regulatory compliance (HIPAA, SOC 2)\n\nAdvisors include people with backgrounds in biometrics and security hardware.' },
     ]
   },
   'threat-analysis': {
@@ -121,8 +121,8 @@ const PDF_TEMPLATES = {
     filename: 'threat-analysis-report.pdf',
     sections: [
       { heading: 'THREAT LANDSCAPE OVERVIEW', body: 'The modern threat landscape includes credential-based attacks, API exploitation, behavioral manipulation, and AI-assisted adversarial techniques. This report analyzes each vector and our countermeasures.' },
-      { heading: 'CREDENTIAL THREATS', body: 'Attack vectors:\n• Credential stuffing (using leaked password databases)\n• Phishing and social engineering\n• Man-in-the-middle attacks\n• Brute force and dictionary attacks\n\nOur countermeasure: DNA biometric authentication eliminates all credential-based attacks. There is no password to steal.' },
-      { heading: 'API SECURITY THREATS', body: 'Attack vectors:\n• Static API key theft and reuse\n• API endpoint enumeration\n• Rate limit bypass\n• Replay attacks\n\nOur countermeasure: IP Shield rotates all API keys every 0.1–5 seconds. By the time an attacker captures a key, it is already invalid.' },
+      { heading: 'CREDENTIAL THREATS', body: 'Attack vectors:\n• Credential stuffing (using leaked password databases)\n• Phishing and social engineering\n• Man-in-the-middle attacks\n• Brute force and dictionary attacks\n\nOur countermeasure: DNA biometric authentication removes the password from the flow, so the usual credential-based vectors have nothing to take. This is a design intent and is pending validation.' },
+      { heading: 'API SECURITY THREATS', body: 'Attack vectors:\n• Static API key theft and reuse\n• API endpoint enumeration\n• Rate limit bypass\n• Replay attacks\n\nOur countermeasure: CipherPass rotates API keys every 0.1–5 seconds, so a captured key is intended to be invalid before it can be reused.' },
       { heading: 'BEHAVIORAL & AI THREATS', body: 'Attack vectors:\n• Slow-and-slow data exfiltration\n• Privilege escalation chaining\n• Deepfake biometric spoofing\n• Adversarial ML attacks\n\nOur countermeasure: Real-time behavioral analysis flags deviations from baseline with < 50ms latency. Auto-blocking prevents escalation.' },
       { heading: 'RED TEAM RESULTS', body: 'Internal red team testing results:\n• Brute force: 94/100 defense score\n• SQL injection: 98/100 defense score\n• Session hijacking: 91/100 defense score\n• DDoS simulation: 72/100 (recommendation: tighten rate limiter thresholds)\n• Privilege escalation: 97/100 defense score\n• Data exfiltration: 68/100 (recommendation: add hard pagination caps)\n\nOverall defense posture: 87/100 — Strong.' },
     ]
@@ -196,53 +196,53 @@ export default function MarketingMaterials() {
 Generated: ${format(new Date(), 'MMMM d, yyyy')}
 Duration: ~3 minutes
 
-[SCENE 1 — 0:00–0:20] OPEN on dramatic cybersecurity threat montage
-NARRATOR: "Every 39 seconds, a cyberattack occurs. Passwords are stolen. APIs are exploited. Identities are stolen. The old way of securing digital assets is broken."
+[SCENE 1 — 0:00–0:20] OPEN on one person locked out of their own accounts
+NARRATOR: "Somewhere right now, someone cannot get back into their own email, their own photos, their own money. Passwords get lost. Recovery flows fail. The old way of proving who you are is broken."
 
 [SCENE 2 — 0:20–0:45] Show the Reclaim Me dashboard
-NARRATOR: "Introducing Reclaim Me — the first platform to combine DNA biometric authentication, dynamic scrambling, and AI-driven threat intelligence in a single unified platform."
+NARRATOR: "Reclaim Me is a personal authentication system designed to help you access and recover your online life, with DNA-based identity intended to serve as your key."
 
 [SCENE 3 — 0:45–1:30] HelixVerify demonstration
-NARRATOR: "Layer One: HelixVerify. Wearable DNA authentication with hardware-backed rotation and liveness. No passwords. No PINs. No secrets that can be stolen. Just you."
+NARRATOR: "Layer one: HelixVerify. A wearable token bound to your genetic markers, with hardware-backed rotation and liveness. No password to remember. No code to read off a screen. Just you."
 [Show HelixVerify wearable token, DNA hash generation, hardware token activation]
 
 [SCENE 4 — 1:30–2:00] CipherPass demonstration
-NARRATOR: "Layer Two: CipherPass. Our protected key and API gateway layer routes every request across multiple universes, automatically detecting failures and rerouting before you notice anything."
+NARRATOR: "Layer two: CipherPass. The access layer that routes each request across your connected services, detecting failures and rerouting before you notice anything."
 [Show request routing, latency graphs, circuit breaker diagram]
 
-[SCENE 5 — 2:00–2:30] Dynamic Scrambler demonstration  
-NARRATOR: "Layer Three: Dynamic Scrambler. Continuous moving-target defense rotating every API key, every data path, every encryption layer — every 100 milliseconds. By the time an attacker captures a credential, it's already gone."
-[Show key rotation counter spinning, protection score at 100%]
+[SCENE 5 — 2:00–2:30] Dynamic Scrambler demonstration
+NARRATOR: "Layer three: Dynamic Scrambler. Keys, data paths, and encryption layers rotate continuously, so a credential captured in transit has a very short life."
+[Show key rotation counter spinning, protection score climbing]
 
 [SCENE 6 — 2:30–3:00] Closing
-NARRATOR: "Reclaim Me. One authentication platform. Zero compromises. Contact us to schedule a live demonstration."
+NARRATOR: "Reclaim Me. One key to the digital life you already have. Contact us to schedule a live demonstration."
 [Logo animation, contact information overlay]`;
 
   const PODCAST_SCRIPT = `RECLAIM ME — PODCAST INTRODUCTION SCRIPT
 Generated: ${format(new Date(), 'MMMM d, yyyy')}
 Duration: ~2 minutes
 
-HOST 1: "Welcome back to the show. Today we're talking about Reclaim Me, a next-generation authentication platform built on three interlocking layers."
+HOST 1: "Welcome back to the show. Today we're talking about Reclaim Me, a personal authentication system built on three interlocking layers."
 
-HOST 2: "That's right. We're looking at a system that replaces passwords with DNA via a wearable token, protects API keys behind an intelligent gateway, and rotates keys and paths 10 times per second."
+HOST 2: "That's right. It replaces the password you have to remember with a DNA-based key, puts an access layer in front of the accounts you already use, and keeps rotating what sits behind it."
 
 HOST 1: "Let's start with the DNA part, because that's the one that blew my mind."
 
-HOST 2: "Exactly. HelixVerify is a DNA-based wearable identity anchor with hardware-backed rotation and liveness. It generates an irreversible cryptographic hash from your genetic markers and binds it to your wearable token."
+HOST 2: "HelixVerify is a DNA-based wearable identity anchor with hardware-backed rotation and liveness. It converts genetic markers into a one-way cryptographic hash and binds that hash to a wearable token."
 
-HOST 1: "And nobody can steal your DNA."
+HOST 1: "So there is no password to lose."
 
-HOST 2: "Not without you noticing. And HelixVerify runs continuous liveness detection to make sure it's actually you in real-time."
+HOST 2: "Nothing to type in, and nothing to read off a screen. It also runs continuous liveness detection to check that the person wearing it is really you."
 
-HOST 1: "Now walk me through the second and third layers — CipherPass and Dynamic Scrambler."
+HOST 1: "Now walk me through the second and third layers, CipherPass and Dynamic Scrambler."
 
-HOST 2: "CipherPass is the protected key and API gateway layer. And Dynamic Scrambler is continuous moving-target defense — changing keys, paths, and encryption layers every 100 milliseconds so any intercepted key is already dead."
+HOST 2: "CipherPass is the access layer in front of your connected accounts. Dynamic Scrambler keeps changing keys, paths, and encryption layers so an intercepted credential stops working quickly."
 
-HOST 1: "And on top of that, behavioral AI watches for anything suspicious."
+HOST 1: "And on top of that, monitoring watches for anything that looks unlike you."
 
-HOST 2: "Right. CipherPass and the AI threat engine work together. If usage patterns suddenly change — different location, unusual hours, too many requests — it flags it immediately and auto-blocks."
+HOST 2: "Right. If usage patterns suddenly change, a different location, unusual hours, too many requests, it flags it and walks you through recovery."
 
-HOST 1: "Three layers of defense. DNA, scrambling, and AI. Listeners, we'll link the full demo in the show notes. Stay secure out there."`;
+HOST 1: "Three layers. Identity, access, and resilience. Listeners, the full demo link is in the show notes."`;
 
   const materials = [
     { id: 'nda', title: 'Non-Disclosure Agreement (NDA)', description: 'Professional NDA — ready to print, sign, and send to prospects or investors', icon: FileText, type: 'pdf', action: () => generatePDF('nda') },

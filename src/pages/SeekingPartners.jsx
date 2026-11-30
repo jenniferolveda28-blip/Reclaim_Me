@@ -142,14 +142,14 @@ export default function SeekingPartners() {
                 subtitle="Reclaim Me — HelixVerify · CipherPass · Dynamic Scrambler"
                 filename="seeking-partners-{date}.pdf"
                 sections={[
-                  { heading: 'EXECUTIVE SUMMARY', body: 'A next-generation authentication platform built on three interlocking layers: HelixVerify (DNA-based wearable identity anchor with hardware-backed rotation and liveness), CipherPass (protected key and API gateway layer), and Dynamic Scrambler (continuous moving-target defense across keys, paths, and encryption layers). The architecture is demonstrated in software. The physical HelixVerify wearable hardware prototype does not exist yet — that is the gap this partnership seeks to close.' },
-                  { heading: 'THE PROBLEM', body: 'Cybercrime damages are projected to reach $10.5T+ annually (Cybersecurity Ventures). 81% of breaches involve stolen credentials. Current authentication methods are structurally broken: passwords get phished, hardware tokens get cloned, 2FA codes are valid for up to 30 seconds (an eternity for automated attacks), and fingerprints/facial scans are spoofed with $200 of equipment. DNA, processed correctly, is the only biometric that cannot be copied from a photo, recording, or stolen device.' },
-                  { heading: 'PILLAR 1 — HELIXVERIFY (DNA Wearable Identity Anchor)', body: 'DNA-based wearable identity anchor with hardware-backed rotation and liveness. Raw DNA is never stored — only a one-way cryptographic hash. A biometric that cannot be stolen from a photo, voice, or fingerprint scanner. Ships as a wearable hardware token. Re-registration after loss takes 30 seconds. GDPR/HIPAA compliant by design.' },
-                  { heading: 'PILLAR 2 — CIPHERPASS (Protected API Gateway)', body: 'Protected key and API gateway layer routing authenticated sessions across connected APIs. AI-driven behavior analysis detects attack patterns in real time. Criminal activity is auto-flagged and auto-blocked. Reduces enterprise API integration complexity by ~90%. Fully functional software demo available now.' },
+                  { heading: 'EXECUTIVE SUMMARY', body: 'Reclaim Me is a personal authentication system designed to help you access and recover your online life, with DNA-based identity intended to serve as your key. It is built on three interlocking layers: HelixVerify (DNA-based wearable identity anchor with hardware-backed rotation and liveness), CipherPass (protected key and API gateway layer), and Dynamic Scrambler (continuous moving-target defense across keys, paths, and encryption layers). The architecture is demonstrated in software. The physical HelixVerify wearable hardware prototype does not exist yet — that is the gap this partnership seeks to close.' },
+                  { heading: 'THE PROBLEM', body: 'Cybercrime damages are projected to reach $10.5T+ annually (Cybersecurity Ventures). 81% of breaches involve stolen credentials. Current authentication methods are structurally broken: passwords get phished, hardware tokens get cloned, 2FA codes are valid for up to 30 seconds (an eternity for automated attacks), and fingerprints/facial scans are spoofed with $200 of equipment. DNA, processed correctly, is intended to be the hardest biometric to copy from a photo, a recording, or a stolen device, and that intent is exactly what this partnership is meant to validate.' },
+                  { heading: 'PILLAR 1 — HELIXVERIFY (DNA Wearable Identity Anchor)', body: 'DNA-based wearable identity anchor with hardware-backed rotation and liveness. Raw DNA is never stored — only a one-way cryptographic hash. A biometric intended to be impractical to take from a photo, a voice, or a fingerprint scanner. Ships as a wearable hardware token. Re-registration after loss takes 30 seconds. GDPR/HIPAA compliant by design.' },
+                  { heading: 'PILLAR 2 — CIPHERPASS (Protected API Gateway)', body: 'Protected key and API gateway layer routing authenticated sessions across connected APIs. AI-driven behavior analysis detects attack patterns in real time. Criminal activity is auto-flagged and auto-blocked. Reduces the complexity of connecting a person\'s accounts by ~90%. Fully functional software demo available now.' },
                   { heading: 'PILLAR 3 — DYNAMIC SCRAMBLER (Moving-Target Defense)', body: 'API keys, routes, encryption layers, and execution paths rotate every 100ms. 300x faster refresh rate than Google Authenticator (0.1s vs 30s). By the time an attacker finishes reconnaissance, every path they mapped is obsolete. Software layer is ready for scientific validation now.' },
                   { heading: 'WHAT EXISTS vs WHAT IS NEEDED', body: 'ALREADY BUILT: Full software platform, DNA hash storage/comparison/verification logic, CipherPass gateway, Dynamic Scrambler engine (software simulation), AI threat detection and attack chain correlation, RBAC and audit logging, automated report generation, investor-facing demos for all core capabilities, plus Exposure Shield data-broker removal as an added benefit.\n\nSTILL NEEDED: Physical HelixVerify wearable hardware prototype, miniaturized DNA extraction sensor array, on-device hash generation chip (tamper-proof secure element), validation of DNA marker extraction speed, accuracy testing at scale, regulatory pathway mapping (FDA, FTC, GDPR, HIPAA), independent scientific peer review, angel or seed funding ($250k-$2M target).' },
-                  { heading: 'WHO WE ARE SEEKING', rows: [['Biomedical/Forensic Scientists', 'DNA extraction from saliva, miniaturized sensors, point-of-care diagnostics'], ['Embedded Systems / Hardware Engineers', 'Secure microcontrollers, tamper-proof chips, IoT biometric devices'], ['Angel Investors / Seed Funds', '$250k-$2M for prototype development. Equity available.'], ['University Research Labs', 'Funded collaboration in biometrics, security hardware, or biotech.'], ['Cybersecurity Researchers', 'Adversarial testing of the IP Shield or DNA hash model.'], ['Co-Founders / Technical Partners', 'Hardware or biotech background. Equity positions open.']] },
-                  { heading: 'MARKET OPPORTUNITY', rows: [['Global Cybersecurity Market', '$300B+'], ['Identity & Access Management TAM', '$55B'], ['YoY Growth in Biometric Security', '23%'], ['Direct Competitors', '$0 — no product combines DNA + moving-target + AI in one platform']] },
+                  { heading: 'WHO WE ARE SEEKING', rows: [['Biomedical/Forensic Scientists', 'DNA extraction from saliva, miniaturized sensors, point-of-care diagnostics'], ['Embedded Systems / Hardware Engineers', 'Secure microcontrollers, tamper-proof chips, IoT biometric devices'], ['Angel Investors / Seed Funds', '$250k-$2M for prototype development. Equity available.'], ['University Research Labs', 'Funded collaboration in biometrics, security hardware, or biotech.'], ['Security & Adversarial Researchers', 'Adversarial testing of the CipherPass layer or the DNA hash model.'], ['Co-Founders / Technical Partners', 'Hardware or biotech background. Equity positions open.']] },
+                  { heading: 'MARKET OPPORTUNITY', rows: [['Global Digital Identity & Access Market', '$300B+'], ['Identity & Access Management TAM', '$55B'], ['YoY Growth in Biometric Security', '23%'], ['Direct Competitors', '$0 — no product combines DNA + moving-target + AI in one platform']] },
                   { heading: 'THE HONEST PITCH', body: 'I am one person. I built all of this — the architecture, the software, the simulations, the security logic — without funding, without a team, and without formal backing. The idea works. The math checks out. What I cannot do alone is build a physical DNA sensor chip or fund prototype manufacturing. If you have those capabilities or connections, we should be talking. A conversation costs nothing.' },
                   { heading: 'CONTACT', rows: [['Email', 'threepillarsecurity@proton.me'], ['Location', 'Texas, USA'], ['Stage', 'Pre-seed / Prototype'], ['Target Raise', '$250k - $2M']] },
                 ]}
@@ -234,7 +234,7 @@ export default function SeekingPartners() {
                 points={[
                   'DNA-based wearable identity anchor with hardware-backed rotation and liveness',
                   'Raw DNA never stored. Only a one-way cryptographic hash.',
-                  'Biometric that cannot be stolen from a photo, voice, or fingerprint scanner',
+                  'Biometric intended to be impractical to take from a photo, a voice, or a fingerprint scanner',
                   'Wearable hardware token ships to user — no phone required',
                   'Re-registration after loss takes 30 seconds via stored hash',
                   'GDPR / HIPAA compliant architecture by design',
@@ -253,7 +253,7 @@ export default function SeekingPartners() {
                   'AI-driven behavior analysis detects attack patterns in real time',
                   'Criminal activity auto-flagged, auto-blocked, authorities notified',
                   'Correlates events across sessions to identify multi-stage attack chains',
-                  'Reduces enterprise API integration complexity by ~90%',
+                  'Reduces the complexity of connecting a person\'s accounts by ~90%',
                   'Fully functional software demo available right now',
                 ]}
               />
@@ -378,15 +378,15 @@ export default function SeekingPartners() {
             </FadeIn>
             <FadeIn delay={0.11}>
               <NeedCard icon={TrendingUp} color="bg-green-600" title="Angel Investors / Seed Funds"
-                desc="The TAM for cybersecurity is $300B+ and growing. We're seeking $250k–$2M to fund prototype development and scientific validation. Equity available." />
+                desc="The TAM for digital identity and access is $300B+ and growing. We're seeking $250k–$2M to fund prototype development and scientific validation. Equity available." />
             </FadeIn>
             <FadeIn delay={0.14}>
               <NeedCard icon={Lightbulb} color="bg-purple-600" title="University Research Labs"
                 desc="If your lab works in biometrics, security hardware, or biotech — this could be a funded research collaboration. IP sharing is on the table." />
             </FadeIn>
             <FadeIn delay={0.17}>
-              <NeedCard icon={Shield} color="bg-red-600" title="Cybersecurity Researchers"
-                desc="If you can attempt to break the IP Shield's moving-target architecture or find weaknesses in the DNA hash model — I want you to try. Adversarial testing is critical." />
+              <NeedCard icon={Shield} color="bg-red-600" title="Security & Adversarial Researchers"
+                desc="If you can attempt to break CipherPass's moving-target architecture or find weaknesses in the DNA hash model, I want you to try. Adversarial testing is critical." />
             </FadeIn>
             <FadeIn delay={0.20}>
               <NeedCard icon={Users} color="bg-cyan-600" title="Co-Founders / Technical Partners"
@@ -457,7 +457,7 @@ export default function SeekingPartners() {
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
             {[
-              { num: '$300B+', label: 'Global cybersecurity market', color: 'text-cyan-400' },
+              { num: '$300B+', label: 'Global digital identity & access market', color: 'text-cyan-400' },
               { num: '$55B', label: 'Identity & access management TAM', color: 'text-blue-400' },
               { num: '23%', label: 'YoY growth in biometric security', color: 'text-purple-400' },
               { num: '$0', label: 'Competitors with DNA + moving-target + AI in one product', color: 'text-green-400' },
