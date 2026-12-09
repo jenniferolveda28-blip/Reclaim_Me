@@ -179,6 +179,7 @@ export const ALL_PAGE_GROUPS = [
       { label: 'Prototype Schematics', to: '/helix-prototype-schematics' },
       { label: 'Token Architecture Paperwork', to: '/helix-token-architecture-paperwork' },
       { label: 'HelixVerify Architecture', to: '/helix-verify-architecture' },
+      { label: 'Hardware Roadmap', to: '/helix-hardware-roadmap' },
       { label: 'About', to: '/About' },
       { label: 'Contact', to: '/Contact' },
       { label: 'Connect AI', to: '/connect' },

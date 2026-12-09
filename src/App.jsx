@@ -143,6 +143,7 @@ import QuantumKeyVault from './pages/QuantumKeyVault';
 import ExposureScans from './pages/ExposureScans';
 import DnaSampleRegistry from './pages/DnaSampleRegistry';
 import ScramblingOperations from './pages/ScramblingOperations';
+import SharedHelixHardwareRoadmap from './pages/shared_HelixHardwareRoadmap';
 
 const { Pages, Layout, mainPage } = pagesConfig;
 const mainPageKey = mainPage ?? Object.keys(Pages)[0];
@@ -327,6 +328,7 @@ const AuthenticatedApp = () => {
         <Route path="/exposure-scans" element={<LayoutWrapper currentPageName="exposure-scans"><ExposureScans /></LayoutWrapper>} />
         <Route path="/dna-sample-registry" element={<LayoutWrapper currentPageName="dna-sample-registry"><DnaSampleRegistry /></LayoutWrapper>} />
         <Route path="/scrambling-operations" element={<LayoutWrapper currentPageName="scrambling-operations"><ScramblingOperations /></LayoutWrapper>} />
+        <Route path="/helix-hardware-roadmap" element={<LayoutWrapper currentPageName="helix-hardware-roadmap"><SharedHelixHardwareRoadmap /></LayoutWrapper>} />
       </Route>
 
       <Route path="*" element={<PageNotFound />} />
