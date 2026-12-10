@@ -6,6 +6,7 @@ import { format } from 'date-fns';
 import { base44 } from '@/api/base44Client';
 import { toast } from 'sonner';
 import { useGuestAuditor } from '@/lib/useGuestAuditor';
+import { INVESTOR_STAGES, normalizeStages } from '@/lib/investorStatus';
 
 export default function ExportAllPagesButton() {
   const { isGuestAuditor } = useGuestAuditor();
@@ -28,7 +29,7 @@ export default function ExportAllPagesButton() {
         base44.entities.CipherPass.list('-created_date', 100),
         base44.entities.SecurityLog.list('-created_date', 50),
         base44.entities.HelixVerifyToken.filter({ is_active: true }),
-        base44.entities.InvestorMeeting.list('-meeting_date', 100),
+        base44.entities.InvestorMeeting.list('-meeting_date', 100).then(normalizeStages),
         base44.entities.CriminalActivityAlert.list('-created_date', 50),
         base44.entities.BehaviorAnomaly.list('-created_date', 50),
         base44.entities.ScramblingSession.list('-created_date', 50),
@@ -321,7 +322,7 @@ export default function ExportAllPagesButton() {
 
       // 19. ExecutiveSummary
       section('18. EXECUTIVE SUMMARY');
-      body(`System Status: ${degradedUniverses.length === 0 ? 'OPERATIONAL' : 'DEGRADED'}\n\nReclaim Me is currently ${degradedUniverses.length === 0 ? 'fully operational' : 'experiencing degradation in ' + degradedUniverses.length + ' universe(s)'}. Key metrics:\n• ${universes.length} API universes connected with ${Math.round(universes.reduce((s, u) => s + (u.success_rate || 100), 0) / Math.max(universes.length, 1))}% average success rate\n• ${securityLogs.length} security events logged in recent period\n• ${threats.length} active threat correlations under monitoring\n• ${anomalies.length} behavior anomalies tracked\n• ${meetings.length} investor pipeline leads with ${meetings.filter(m => m.status === 'Interested' || m.status === 'Negotiating').length} active negotiations\n• ${hardwareTokens.length} hardware tokens active\n• ${scrambling.filter(s => s.status === 'active').length} scrambling sessions protecting the system\n\nRecommendation: ${alerts.filter(a => a.status === 'open').length > 0 ? 'Review open criminal activity alerts immediately.' : 'All systems nominal in demo environment — continue internal testing'}`);
+      body(`System Status: ${degradedUniverses.length === 0 ? 'OPERATIONAL' : 'DEGRADED'}\n\nReclaim Me is currently ${degradedUniverses.length === 0 ? 'fully operational' : 'experiencing degradation in ' + degradedUniverses.length + ' universe(s)'}. Key metrics:\n• ${universes.length} API universes connected with ${Math.round(universes.reduce((s, u) => s + (u.success_rate || 100), 0) / Math.max(universes.length, 1))}% average success rate\n• ${securityLogs.length} security events logged in recent period\n• ${threats.length} active threat correlations under monitoring\n• ${anomalies.length} behavior anomalies tracked\n• ${meetings.length} investor pipeline leads with ${meetings.filter(m => m.status === 'Interested' || m.status === 'Negotiating').length} interested or negotiating\n• ${hardwareTokens.length} hardware tokens active\n• ${scrambling.filter(s => s.status === 'active').length} scrambling sessions protecting the system\n\nRecommendation: ${alerts.filter(a => a.status === 'open').length > 0 ? 'Review open criminal activity alerts immediately.' : 'All systems nominal in demo environment — continue internal testing'}`);
       body('[DEMO ENVIRONMENT NOTE] This report reflects internal test data from a demo environment. Security metrics are simulated. Hardware prototype required for full functionality. Not for production use.');
 
       // 20. QuantumKeyManagement
@@ -400,6 +401,7 @@ export default function ExportAllPagesButton() {
         ['Negotiating', statusCounts['Negotiating'] || 0],
         ['Interested', statusCounts['Interested'] || 0],
         ['Passed', statusCounts['Passed'] || 0],
+        ['Other (not a pipeline stage)', meetings.filter(m => !INVESTOR_STAGES.includes(m.status)).length],
       ]);
 
       // 29. TexasNDA
@@ -409,7 +411,7 @@ export default function ExportAllPagesButton() {
       // 30. InvestorOverview
       section('28. INVESTOR OVERVIEW');
       rows([
-        ['Pipeline Value', `${meetings.filter(m => m.status === 'Interested' || m.status === 'Negotiating').length} active negotiations`],
+        ['Interested or Negotiating', meetings.filter(m => m.status === 'Interested' || m.status === 'Negotiating').length],
         ['Avg Interest', meetings.length > 0 ? `${(meetings.reduce((s, m) => s + Number(m.interest_level || 0), 0) / meetings.length).toFixed(1)}/5` : 'N/A'],
         ['Follow-ups Due', meetings.filter(m => m.status === 'Follow-up Needed').length],
         ['Meetings Held', meetings.filter(m => m.status === 'Meeting Scheduled' || m.status === 'Interested' || m.status === 'Negotiating' || m.status === 'Passed').length],

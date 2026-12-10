@@ -1,3 +1,4 @@
+import { normalizeStages } from '@/lib/investorStatus';
 import React from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
@@ -22,7 +23,7 @@ const STATUS_COLORS = {
 export default function LeadActivitySummary() {
   const { data: meetings = [] } = useQuery({
     queryKey: ['investor_meetings_summary'],
-    queryFn: () => base44.entities.InvestorMeeting.list('-created_date', 200),
+    queryFn: () => base44.entities.InvestorMeeting.list('-created_date', 200).then(normalizeStages),
   });
 
   // Compute activity score per lead

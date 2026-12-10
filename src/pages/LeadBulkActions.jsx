@@ -1,3 +1,4 @@
+import { normalizeStages } from '@/lib/investorStatus';
 import React, { useState, useMemo } from 'react';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
@@ -34,7 +35,7 @@ export default function LeadBulkActions() {
 
   const { data: meetings = [] } = useQuery({
     queryKey: ['investor_meetings_bulk'],
-    queryFn: () => base44.entities.InvestorMeeting.list('-meeting_date', 200),
+    queryFn: () => base44.entities.InvestorMeeting.list('-meeting_date', 200).then(normalizeStages),
   });
 
   const filtered = useMemo(() => {

@@ -1,3 +1,4 @@
+import { normalizeStages } from '@/lib/investorStatus';
 import React from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
@@ -8,7 +9,7 @@ import { TrendingUp, FileText, ShieldAlert, Users, Download } from 'lucide-react
 
 export default function InvestorReportingHub() {
   const { data: reports = [], isLoading: repLoading } = useQuery({ queryKey: ['invReports'], queryFn: () => base44.entities.SecurityReport.list('-created_date', 100) });
-  const { data: meetings = [], isLoading: meetLoading } = useQuery({ queryKey: ['invMeetingsHub'], queryFn: () => base44.entities.InvestorMeeting.list('-created_date', 100) });
+  const { data: meetings = [], isLoading: meetLoading } = useQuery({ queryKey: ['invMeetingsHub'], queryFn: () => base44.entities.InvestorMeeting.list('-created_date', 100).then(normalizeStages) });
   const { data: threats = [], isLoading: threatLoading } = useQuery({ queryKey: ['invThreats'], queryFn: () => base44.entities.ThreatCorrelation.list('-created_date', 100) });
 
   const isLoading = repLoading || meetLoading || threatLoading;

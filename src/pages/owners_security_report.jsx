@@ -1,3 +1,4 @@
+import { normalizeStages } from '@/lib/investorStatus';
 import React from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
@@ -37,7 +38,7 @@ const Section = ({ icon: Icon, title, children }) => (
 export default function OwnersSecurityReport() {
   const investors = useQuery({
     queryKey: ['owner-report', 'investorMeetings'],
-    queryFn: () => base44.entities.InvestorMeeting.list('-created_date', 50)
+    queryFn: () => base44.entities.InvestorMeeting.list('-created_date', 50).then(normalizeStages)
   });
   const warrants = useQuery({
     queryKey: ['owner-report', 'auditorWarrants'],

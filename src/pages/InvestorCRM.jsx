@@ -1,3 +1,4 @@
+import { normalizeStages } from '@/lib/investorStatus';
 import React, { useState } from 'react';
 import { base44 } from '@/api/base44Client';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
@@ -282,7 +283,7 @@ export default function InvestorCRM() {
 
   const { data: meetings = [] } = useQuery({
     queryKey: ['investor_meetings'],
-    queryFn: () => base44.entities.InvestorMeeting.list('-meeting_date', 100),
+    queryFn: () => base44.entities.InvestorMeeting.list('-meeting_date', 100).then(normalizeStages),
   });
 
   const saveMutation = useMutation({
@@ -348,7 +349,7 @@ export default function InvestorCRM() {
 
   const stats = {
     total: meetings.length,
-    interested: meetings.filter(m => m.status === 'interested' || m.status === 'negotiating').length,
+    interested: meetings.filter(m => m.status === 'Interested' || m.status === 'Negotiating').length,
     avgInterest: meetings.length ? (meetings.reduce((s, m) => s + parseInt(m.interest_level || 3), 0) / meetings.length).toFixed(1) : '—',
     followUps: meetings.filter(m => m.follow_up_date && new Date(m.follow_up_date) >= new Date()).length,
   };
